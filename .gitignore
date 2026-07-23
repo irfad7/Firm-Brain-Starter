@@ -1,0 +1,27 @@
+# ── Secrets. Never commit these. ────────────────────────────────────────────
+.env
+.env.local
+*.key
+*.pem
+secrets/
+
+# ── Client data ─────────────────────────────────────────────────────────────
+# Real matter folders belong in your firm's PRIVATE copy of this repo, never in
+# a public fork. The EXAMPLE- matter is fictional and safe to keep.
+# If you ever make your firm's brain public, uncomment these two lines:
+# matters/*
+# !matters/EXAMPLE-*/
+
+# ── OS noise ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Editors ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── Claude ──────────────────────────────────────────────────────────────────
+# NOTE: .claude/skills/ is tracked ON PURPOSE. That folder is how your firm's
+# skills reach your teammates. Only per-machine local settings are ignored.
+.claude/settings.local.json

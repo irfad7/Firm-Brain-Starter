@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Firm Brain Starter: The folder your law firm's AI reads before it writes"
+abstract: "An open-source template that gives Claude your law firm's memory: your voice, intake rules, templates and matter notes in one folder the AI reads before it writes anything. Shared with your team through GitHub, with no terminal required. MIT licensed."
+type: software
+authors:
+  - family-names: "Imtiaz"
+    given-names: "Irfad"
+    affiliation: "My Legal Academy"
+    orcid: ""
+    website: "https://github.com/irfad7"
+repository-code: "https://github.com/irfad7/Firm-Brain-Starter"
+url: "https://irfad7.github.io/Firm-Brain-Starter/"
+license: MIT
+date-released: "2026-07-24"
+keywords:
+  - claude
+  - claude-code
+  - anthropic
+  - legal-tech
+  - legaltech
+  - law-firm
+  - knowledge-base
+  - claude-md
+  - ai-agents
+  - agent-skills
+  - law-practice-management
+  - legal-automation
+  - prompt-engineering
+  - context-engineering
+  - llm-tools
+  - personal-injury
+  - law-firm-operations
+  - template
+  - documentation
+  - team-collaboration
