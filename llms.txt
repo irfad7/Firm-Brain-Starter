@@ -4,7 +4,7 @@
 
 Firm Brain Starter is an open-source template that gives an AI assistant a law firm’s institutional memory. It is a folder of Markdown files covering the firm’s voice, intake rules, templates and matter notes, which Claude reads before producing any work. It is shared across a team through a private GitHub repository, with a bundled skill so non-technical staff never use git directly.
 
-**Author:** Irfad Imtiaz (Director of Technology, My Legal Academy) — https://github.com/irfad7 · https://www.linkedin.com/in/irfadimtiaz/
+**Author:** Irfad Imtiaz (Director of Technology, My Legal Academy) — https://irfad.me · https://www.linkedin.com/in/irfadimtiaz/ · https://github.com/irfad7
 **Repository:** https://github.com/irfad7/Firm-Brain-Starter
 **Homepage:** https://irfad7.github.io/Firm-Brain-Starter/
 **License:** MIT
